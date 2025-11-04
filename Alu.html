@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Huddy Pharmacy Hub</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #e6f2e6;
+            color: #333;
+        }
+        
+        header {
+            background-color: #2e7d32;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        
+        nav {
+            background-color: #388e3c;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            padding: 10px;
+        }
+        
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        
+        .hero {
+            background-color: #a5d6a7;
+            padding: 40px;
+            text-align: center;
+        }
+        
+        .products {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            padding: 20px;
+        }
+        
+        .product {
+            background-color: white;
+            border: 1px solid #ccc;
+            padding: 15px;
+            border-radius: 8px;
+            text-align: center;
+        }
+        
+        .product button {
+            background-color: #2e7d32;
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        
+        .contact {
+            background-color: #c8e6c9;
+            padding: 20px;
+            text-align: center;
+        }
+        
+        footer {
+            background-color: #1b5e20;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Huddy Pharmacy Hub</h1>
+        <p>Your trusted health partner in UCC and beyond</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#products">Products</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <section class="hero" id="home">
+        <h2>Welcome to Huddy Pharmacy Hub</h2>
+        <p>Affordable, reliable, and student-friendly pharmacy services</p>
+    </section>
+
+    <section class="products" id="products">
+        <div class="product">
+            <h3>Paracetamol</h3>
+            <p>Fast relief for headaches and fever</p>
+            <button>Buy Now</button>
+        </div>
+        <div class="product">
+            <h3>Vitamin C</h3>
+            <p>Boost your immunity daily</p>
+            <button>Buy Now</button>
+        </div>
+        <div class="product">
+            <h3>Cough Syrup</h3>
+            <p>Soothing relief for dry and wet coughs</p>
+            <button>Buy Now</button>
+        </div>
+    </section>
+
+    <section class="contact" id="contact">
+        <h2>Contact Us</h2>
+        <p>📍 UCC Campus, Cape Coast</p>
+        <p>📞 055-123-4567</p>
+        <p>📧 huddypharmacyhub@gmail.com</p>
+        <button onclick="window.location.href='mailto:huddypharmacyhub@gmail.com'">Email Us</button>
+        <button onclick="window.location.href='https://wa.me/233551234567'">WhatsApp</button>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Huddy Pharmacy Hub. All rights reserved.</p>
+    </footer>
+
+</body>
+
+</html>
